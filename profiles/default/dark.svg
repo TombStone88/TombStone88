@@ -32,6 +32,7 @@
   
 
   
+  
     <g transform="translate(0, 0)" id="widget-widget_1794027430405_0">
 
       
@@ -65,7 +66,7 @@
       <rect class="" x="0" y="0" width="778" height="280" fill="#060606" stroke="#060606" stroke-width="1" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> TombStone88@github </tspan><tspan fill="#3d444d">────────────────────────────────────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">......................................................</tspan><tspan fill="#c9d1d9"> 1 year, 9 months, 6 days</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">......................................................</tspan><tspan fill="#c9d1d9"> 1 year, 9 months, 8 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Location: </tspan><tspan fill="#484f58">......................................</tspan><tspan fill="#c9d1d9"> Bhetasi Ba Bhag, Vasad, gujarat 388307</tspan></text>
 <text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">....................................................</tspan><tspan fill="#c9d1d9"> Java, Rust, Dart, React</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">───────────────────────────────────────────────────────────────────────────────</tspan></text>
@@ -87,11 +88,11 @@
     <svg xmlns="http://www.w3.org/2000/svg" width="781" height="104" viewBox="0 0 800 60" preserveAspectRatio="xMidYMid meet">
       <defs>
         <linearGradient id="mqBg-widget_36cc421c-0b1e-4cfc-bb7d-4c2455619be6" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="#0b0f14"/>
-          <stop offset="100%" stop-color="#151c25"/>
+          <stop offset="0%" stop-color="#0b0f14" />
+          <stop offset="100%" stop-color="#151c25" />
         </linearGradient>
         <clipPath id="mqClip-widget_36cc421c-0b1e-4cfc-bb7d-4c2455619be6">
-          <rect width="800" height="60" rx="10"/>
+          <rect width="800" height="60" rx="10" />
         </clipPath>
         <style>
           @keyframes mqScroll-widget_36cc421c-0b1e-4cfc-bb7d-4c2455619be6 {
@@ -104,97 +105,97 @@
           }
         </style>
       </defs>
-      <rect width="800" height="60" rx="10" fill="url(#mqBg-widget_36cc421c-0b1e-4cfc-bb7d-4c2455619be6)"/>
-      <rect width="800" height="60" rx="10" fill="none" stroke="#2b303a" stroke-width="1" opacity="0.5"/>
+      <rect width="800" height="60" rx="10" fill="url(#mqBg-widget_36cc421c-0b1e-4cfc-bb7d-4c2455619be6)" />
+      <rect width="800" height="60" rx="10" fill="none" stroke="#2b303a" stroke-width="1" opacity="0.5" />
       <g clip-path="url(#mqClip-widget_36cc421c-0b1e-4cfc-bb7d-4c2455619be6)">
         <g class="mq-track-widget_36cc421c-0b1e-4cfc-bb7d-4c2455619be6">
-          <rect x="0" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+          <rect x="0" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="31" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
-<rect x="73" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="73" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="111" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
-<rect x="160" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="160" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="195" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">python</text>
-<rect x="240" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="240" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="264" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
-<rect x="299" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="299" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="327" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Rust</text>
-<rect x="365" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="365" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="393" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Java</text>
-<rect x="431" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="431" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="459" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Dart</text>
-<rect x="497" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="497" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="539" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
-<rect x="591" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="591" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="629" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
-<rect x="678" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="678" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="720" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
-<rect x="772" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="772" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="803" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Figma</text>
-<rect x="845" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="845" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="876" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
-<rect x="918" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="918" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="956" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
-<rect x="1005" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1005" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1040" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">python</text>
-<rect x="1085" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1085" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1109" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
-<rect x="1144" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1144" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1172" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Rust</text>
-<rect x="1210" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1210" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1238" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Java</text>
-<rect x="1276" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1276" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1304" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Dart</text>
-<rect x="1342" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1342" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1384" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
-<rect x="1436" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1436" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1474" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
-<rect x="1523" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1523" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1565" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
-<rect x="1617" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1617" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1648" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Figma</text>
-          <rect x="845" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+          <rect x="845" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="876" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
-<rect x="918" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="918" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="956" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
-<rect x="1005" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1005" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1040" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">python</text>
-<rect x="1085" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1085" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1109" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
-<rect x="1144" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1144" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1172" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Rust</text>
-<rect x="1210" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1210" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1238" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Java</text>
-<rect x="1276" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1276" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1304" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Dart</text>
-<rect x="1342" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1342" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1384" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
-<rect x="1436" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1436" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1474" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
-<rect x="1523" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1523" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1565" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
-<rect x="1617" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1617" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1648" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Figma</text>
-<rect x="1690" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1690" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1721" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
-<rect x="1763" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1763" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1801" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
-<rect x="1850" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1850" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1885" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">python</text>
-<rect x="1930" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1930" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="1954" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
-<rect x="1989" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="1989" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="2017" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Rust</text>
-<rect x="2055" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="2055" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="2083" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Java</text>
-<rect x="2121" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="2121" y="16" width="56" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="2149" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Dart</text>
-<rect x="2187" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="2187" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="2229" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
-<rect x="2281" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="2281" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="2319" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
-<rect x="2368" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="2368" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="2410" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
-<rect x="2462" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<rect x="2462" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1" />
 <text x="2493" y="35" font-family="Consolas, monospace" font-size="12" fill="#e5e5e5" text-anchor="middle" dominant-baseline="auto" font-weight="500">Figma</text>
         </g>
       </g>
@@ -221,21 +222,21 @@
         </style>
       </defs>
 
-      <rect width="800" height="520" fill="#0B0F0C"/>
-      <rect x="14" y="14" width="772" height="492" rx="10" fill="#101511" stroke="#2A342B" stroke-width="1.2"/>
+      <rect width="800" height="520" fill="#0B0F0C" />
+      <rect x="14" y="14" width="772" height="492" rx="10" fill="#101511" stroke="#2A342B" stroke-width="1.2" />
 
-      <!-- Chrome Bar -->
-      <path d="M14 48V24 a10 10 0 0 1 10-10 h752 a10 10 0 0 1 10 10 v24 Z" fill="#1A211B"/>
-      <path d="M14 48 h772" stroke="#2A342B" stroke-width="1"/>
+      
+      <path d="M14 48V24 a10 10 0 0 1 10-10 h752 a10 10 0 0 1 10 10 v24 Z" fill="#1A211B" />
+      <path d="M14 48 h772" stroke="#2A342B" stroke-width="1" />
 
-      <!-- Control Circles -->
-      <circle cx="38" cy="31" r="5.5" fill="#FF5F57"/>
-      <circle cx="57" cy="31" r="5.5" fill="#FEBC2E"/>
-      <circle cx="76" cy="31" r="5.5" fill="#28C840"/>
+      
+      <circle cx="38" cy="31" r="5.5" fill="#FF5F57" />
+      <circle cx="57" cy="31" r="5.5" fill="#FEBC2E" />
+      <circle cx="76" cy="31" r="5.5" fill="#28C840" />
 
       <text x="400" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing=".5" fill="#8CA08E">TombStone88@github: ~/projects</text>
 
-      <!-- Terminal Body -->
+      
       <g>
         
       <g class="ln-widget_53d50df7-c826-4910-a5fb-64d278523750" style="animation-delay: 0ms">
@@ -325,7 +326,7 @@
         
     <g class="cur-widget_53d50df7-c826-4910-a5fb-64d278523750">
       <text x="46" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#b6a891" font-weight="700">$</text>
-      <rect x="61" y="368" width="7" height="13" fill="#b6a891"/>
+      <rect x="61" y="368" width="7" height="13" fill="#b6a891" />
     </g>
   
       </g>
@@ -341,15 +342,7 @@
       
       
       
-      <svg
-  xmlns="http://www.w3.org/2000/svg"
-  id="widget_cd49cdc5-a6bd-47df-b282-616c5d6d35d3"
-  width="480"
-  height="480"
-  viewBox="0 0 400 262"
-  preserveAspectRatio="xMidYMid meet"
-  fill="none"
->
+      <svg xmlns="http://www.w3.org/2000/svg" id="widget_cd49cdc5-a6bd-47df-b282-616c5d6d35d3" width="480" height="480" viewBox="0 0 400 262" preserveAspectRatio="xMidYMid meet" fill="none">
   <style>
     
     #widget_cd49cdc5-a6bd-47df-b282-616c5d6d35d3 text {
@@ -466,7 +459,7 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e"></tspan><tspan fill="#30363d">──────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  1/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#3fb950" font-weight="bold">  7/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold">  8/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold">  6/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold">  5/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 23/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 13/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -514,7 +507,7 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e"></tspan><tspan fill="#30363d">──────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  2/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 13/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold"> 14/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 10/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold">  9/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">######</tspan><tspan fill="#30363d">────────</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 41/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 23/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -534,7 +527,7 @@
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">#######</tspan><tspan fill="#30363d">───────</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 47/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 27/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">16/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">15/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-9">
@@ -546,11 +539,11 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e"></tspan><tspan fill="#30363d">──────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  3/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 17/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold"> 19/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 13/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 12/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">#######</tspan><tspan fill="#30363d">───────</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 53/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 30/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">18/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">17/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-10">
@@ -562,11 +555,11 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e"></tspan><tspan fill="#30363d">──────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  3/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 19/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold"> 21/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 14/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 13/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">########</tspan><tspan fill="#30363d">──────</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 59/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">#####</tspan><tspan fill="#30363d">─────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 33/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">20/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">19/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-11">
@@ -582,7 +575,7 @@
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">#########</tspan><tspan fill="#30363d">─────</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 65/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">#####</tspan><tspan fill="#30363d">─────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 37/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">22/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">21/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-12">
@@ -594,11 +587,11 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  4/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 22/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold"> 25/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 17/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 16/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">##########</tspan><tspan fill="#30363d">────</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 70/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">######</tspan><tspan fill="#30363d">────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 40/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">24/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">23/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-13">
@@ -610,11 +603,11 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  4/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 24/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold"> 27/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 18/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">##</tspan><tspan fill="#30363d">────────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 17/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">###########</tspan><tspan fill="#30363d">───</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 76/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">######</tspan><tspan fill="#30363d">────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 43/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">26/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">25/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-14">
@@ -626,11 +619,11 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  5/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 26/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold"> 29/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 20/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 19/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">###########</tspan><tspan fill="#30363d">───</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 82/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">#######</tspan><tspan fill="#30363d">───────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 47/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">28/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">27/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-15">
@@ -642,11 +635,11 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">#</tspan><tspan fill="#30363d">─────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  5/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#3fb950">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 28/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Impact        </tspan>[<tspan fill="#d2a8ff">####</tspan><tspan fill="#30363d">──────────</tspan>] <tspan fill="#d2a8ff" font-weight="bold"> 31/100</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 21/100</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Growth        </tspan>[<tspan fill="#58a6ff">###</tspan><tspan fill="#30363d">───────────</tspan>] <tspan fill="#58a6ff" font-weight="bold"> 20/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintenance   </tspan>[<tspan fill="#39c5cf">############</tspan><tspan fill="#30363d">──</tspan>] <tspan fill="#39c5cf" font-weight="bold"> 88/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Project Health</tspan>[<tspan fill="#3fb950">#######</tspan><tspan fill="#30363d">───────</tspan>] <tspan fill="#3fb950" font-weight="bold"> 50/100</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">30/100</tspan>    <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#3fb950" font-weight="bold">C RANK                </tspan> <tspan fill="#8b949e">TOTAL SCORE:</tspan> <tspan fill="#ffbd2e" font-weight="bold">29/100</tspan>    <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
 
